@@ -1,34 +1,22 @@
-<p align="center"><img src="docs/banner.svg" alt="Renovation Savings" width="100%"></p>
+<img src="docs/media/header.webp" width="100%" alt="Renovation savings. When does insulating a house pay for itself?">
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"></p>
+**New windows cost money today and save a little every year.** Move the sliders and see in which year they have paid for themselves.
 
-<p align="center">
-<img src="docs/media/House-energy-saving-dummy-model.png" width="70%" alt="Running locally" title="Running locally">
-<br><sub>Running locally</sub></p>
+## How it works
 
-## At a glance
+<img src="docs/media/how-it-works.webp" width="100%" alt="1. Describe: Set the size of the house. 2. Upgrade: Set the cost and savings of each upgrade. 3. Compare: See the savings add up year by year. 4. Decide: Find the year it pays for itself.">
 
-```mermaid
-flowchart LR
-n0["Cost and savings sliders"] --> n1["Yearly saving with price rise"]
-n1["Yearly saving with price rise"] --> n2["Break-even year"]
-classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
-class n0,n1,n2 s
-```
-
-**Sliders for renovation cost and savings, showing when a renovation pays for itself.**
-
-## Run it
+## Try it
 
 ```bash
+git clone https://github.com/Sushruths04/House-energy-saving-dummy-model.git
+cd House-energy-saving-dummy-model
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Limits
+## Good to know
 
-A simple demo, not an energy simulation.
+This is a small teaching demo for a single house. It adds up the numbers you enter and does not simulate heat or weather. For modelled data on German districts, see [HUB4LCA](https://hub4lca.e3d.rwth-aachen.de).
 
----
-
-The earlier, longer notes are kept in [docs/README_original.md](docs/README_original.md).
+<sub><a href="docs/README_previous.md">Earlier version of this page</a></sub>
