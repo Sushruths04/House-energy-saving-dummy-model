@@ -1,10 +1,10 @@
-<img src="docs/media/header.webp" width="100%" alt="Renovation savings. When does insulating a house pay for itself?">
+<img src="docs/media/header.webp" width="100%" alt="Renovation savings. Calculates when insulating a house pays for itself.">
 
-**New windows cost money today and save a little every year.** Move the sliders and see in which year they have paid for themselves.
+This calculator shows when a home renovation pays for itself. Set the cost and the yearly savings, and it finds the year in which you break even.
 
 ## How it works
 
-<img src="docs/media/how-it-works.webp" width="100%" alt="1. Describe: Set the size of the house. 2. Upgrade: Set the cost and savings of each upgrade. 3. Compare: See the savings add up year by year. 4. Decide: Find the year it pays for itself.">
+<img src="docs/media/how-it-works.webp" width="100%" alt="Describe: Set the size of the house. Upgrade: Set the cost and savings of each upgrade. Compare: See the savings add up year by year. Decide: Find the year it pays for itself.">
 
 ## Try it
 
